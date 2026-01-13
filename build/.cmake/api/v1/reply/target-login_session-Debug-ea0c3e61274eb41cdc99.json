@@ -1,0 +1,440 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "_deps/drogon-build/examples/login_session"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"target_link_libraries",
+			"set_target_properties",
+			"find_package",
+			"add_custom_command",
+			"drogon_create_views",
+			"add_definitions",
+			"set_property",
+			"target_sources"
+		],
+		"files" : 
+		[
+			"build/_deps/drogon-src/examples/CMakeLists.txt",
+			"build/_deps/drogon-src/CMakeLists.txt",
+			"build/_deps/drogon-src/trantor/CMakeLists.txt",
+			"build/_deps/drogon-src/trantor/cmake_modules/Findc-ares.cmake",
+			"build/_deps/drogon-src/cmake_modules/FindJsoncpp.cmake",
+			"build/_deps/drogon-src/cmake_modules/FindUUID.cmake",
+			"build/_deps/drogon-src/cmake_modules/FindBrotli.cmake",
+			"build/_deps/drogon-src/cmake_modules/FindSQLite3.cmake",
+			"build/_deps/drogon-src/cmake/DrogonUtilities.cmake"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 20,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 139,
+				"parent" : 2
+			},
+			{
+				"file" : 2
+			},
+			{
+				"command" : 1,
+				"file" : 2,
+				"line" : 185,
+				"parent" : 4
+			},
+			{
+				"command" : 3,
+				"file" : 2,
+				"line" : 252,
+				"parent" : 4
+			},
+			{
+				"file" : 3,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 3,
+				"line" : 16,
+				"parent" : 7
+			},
+			{
+				"command" : 1,
+				"file" : 2,
+				"line" : 284,
+				"parent" : 4
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 148,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 190,
+				"parent" : 2
+			},
+			{
+				"file" : 4,
+				"parent" : 11
+			},
+			{
+				"command" : 2,
+				"file" : 4,
+				"line" : 67,
+				"parent" : 12
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 222,
+				"parent" : 2
+			},
+			{
+				"file" : 5,
+				"parent" : 14
+			},
+			{
+				"command" : 2,
+				"file" : 5,
+				"line" : 110,
+				"parent" : 15
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 245,
+				"parent" : 2
+			},
+			{
+				"file" : 6,
+				"parent" : 17
+			},
+			{
+				"command" : 2,
+				"file" : 6,
+				"line" : 45,
+				"parent" : 18
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 439,
+				"parent" : 2
+			},
+			{
+				"file" : 7,
+				"parent" : 20
+			},
+			{
+				"command" : 2,
+				"file" : 7,
+				"line" : 33,
+				"parent" : 21
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 507,
+				"parent" : 2
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 21,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 8,
+				"line" : 57,
+				"parent" : 24
+			},
+			{
+				"command" : 6,
+				"file" : 1,
+				"line" : 248,
+				"parent" : 2
+			},
+			{
+				"command" : 6,
+				"file" : 1,
+				"line" : 234,
+				"parent" : 2
+			},
+			{
+				"command" : 7,
+				"file" : 0,
+				"line" : 61,
+				"parent" : 0
+			},
+			{
+				"command" : 8,
+				"file" : 8,
+				"line" : 71,
+				"parent" : 24
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -std=c++17"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 26,
+					"define" : "USE_BROTLI"
+				},
+				{
+					"backtrace" : 27,
+					"define" : "USE_OSSP_UUID=0"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 1,
+					"isSystem" : true,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor"
+				},
+				{
+					"backtrace" : 1,
+					"isSystem" : true,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc"
+				},
+				{
+					"backtrace" : 1,
+					"isSystem" : true,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc"
+				},
+				{
+					"backtrace" : 1,
+					"isSystem" : true,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc"
+				},
+				{
+					"backtrace" : 1,
+					"isSystem" : true,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc"
+				},
+				{
+					"backtrace" : 1,
+					"isSystem" : true,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-build"
+				},
+				{
+					"backtrace" : 1,
+					"isSystem" : true,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-build/exports"
+				},
+				{
+					"backtrace" : 1,
+					"isSystem" : true,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					28
+				],
+				"standard" : "17"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 1,
+			"id" : "drogon::@3e48f7b6fa41bde1e32a"
+		},
+		{
+			"backtrace" : 1,
+			"id" : "trantor::@8304ebb9aecab0fb08f9"
+		},
+		{
+			"backtrace" : 25,
+			"id" : "drogon_ctl::@2058937a0b9a64ffea5e"
+		}
+	],
+	"id" : "login_session::@afc520e9c403fb276f61",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-g",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 1,
+				"fragment" : "../libdrogon.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "../trantor/libtrantor.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "/usr/lib/libssl.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "/usr/lib/libcrypto.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 8,
+				"fragment" : "/usr/lib/libcares.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 9,
+				"fragment" : "-lpthread",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 10,
+				"fragment" : "-ldl",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 13,
+				"fragment" : "/usr/lib/libjsoncpp.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 16,
+				"fragment" : "/lib/libuuid.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 19,
+				"fragment" : "/usr/lib/libbrotlidec.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 19,
+				"fragment" : "/usr/lib/libbrotlienc.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 19,
+				"fragment" : "/usr/lib/libbrotlicommon.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 22,
+				"fragment" : "/usr/lib/libsqlite3.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 23,
+				"fragment" : "/usr/lib/libz.so",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "login_session",
+	"nameOnDisk" : "login_session",
+	"paths" : 
+	{
+		"build" : "_deps/drogon-build/examples",
+		"source" : "build/_deps/drogon-src/examples"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				3,
+				4
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/examples/login_session/main.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 29,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/_deps/drogon-build/examples/LoginPage.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 29,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/_deps/drogon-build/examples/LogoutPage.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/_deps/drogon-build/examples/LoginPage.h.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/_deps/drogon-build/examples/LogoutPage.h.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "EXECUTABLE"
+}

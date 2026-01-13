@@ -1,0 +1,1076 @@
+[
+{
+  "directory": "/home/sgdsg/projects/signal/build",
+  "command": "/usr/bin/g++  -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -o CMakeFiles/signal.dir/main.cpp.o -c /home/sgdsg/projects/signal/main.cpp",
+  "file": "/home/sgdsg/projects/signal/main.cpp",
+  "output": "CMakeFiles/signal.dir/main.cpp.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build",
+  "command": "/usr/bin/g++  -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -o CMakeFiles/signal.dir/SignalConfig.cc.o -c /home/sgdsg/projects/signal/SignalConfig.cc",
+  "file": "/home/sgdsg/projects/signal/SignalConfig.cc",
+  "output": "CMakeFiles/signal.dir/SignalConfig.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build",
+  "command": "/usr/bin/g++  -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -o CMakeFiles/signal.dir/WebSocketManager.cc.o -c /home/sgdsg/projects/signal/WebSocketManager.cc",
+  "file": "/home/sgdsg/projects/signal/WebSocketManager.cc",
+  "output": "CMakeFiles/signal.dir/WebSocketManager.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build",
+  "command": "/usr/bin/g++  -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -o CMakeFiles/signal.dir/ConfigController.cc.o -c /home/sgdsg/projects/signal/ConfigController.cc",
+  "file": "/home/sgdsg/projects/signal/ConfigController.cc",
+  "output": "CMakeFiles/signal.dir/ConfigController.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build",
+  "command": "/usr/bin/g++  -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -o CMakeFiles/signal.dir/DtoJson.cc.o -c /home/sgdsg/projects/signal/DtoJson.cc",
+  "file": "/home/sgdsg/projects/signal/DtoJson.cc",
+  "output": "CMakeFiles/signal.dir/DtoJson.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build",
+  "command": "/usr/bin/g++  -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -o CMakeFiles/signal.dir/SignalManager.cc.o -c /home/sgdsg/projects/signal/SignalManager.cc",
+  "file": "/home/sgdsg/projects/signal/SignalManager.cc",
+  "output": "CMakeFiles/signal.dir/SignalManager.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build",
+  "command": "/usr/bin/g++  -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -o CMakeFiles/signal.dir/SinGenerator.cc.o -c /home/sgdsg/projects/signal/SinGenerator.cc",
+  "file": "/home/sgdsg/projects/signal/SinGenerator.cc",
+  "output": "CMakeFiles/signal.dir/SinGenerator.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build",
+  "command": "/usr/bin/g++  -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -o CMakeFiles/signal.dir/FFTGenerator.cc.o -c /home/sgdsg/projects/signal/FFTGenerator.cc",
+  "file": "/home/sgdsg/projects/signal/FFTGenerator.cc",
+  "output": "CMakeFiles/signal.dir/FFTGenerator.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build",
+  "command": "/usr/bin/g++  -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -o CMakeFiles/signal.dir/ConnectionPtrWrapper.cc.o -c /home/sgdsg/projects/signal/ConnectionPtrWrapper.cc",
+  "file": "/home/sgdsg/projects/signal/ConnectionPtrWrapper.cc",
+  "output": "CMakeFiles/signal.dir/ConnectionPtrWrapper.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build",
+  "command": "/usr/bin/g++  -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -o CMakeFiles/signal.dir/ComponentInterface.cc.o -c /home/sgdsg/projects/signal/ComponentInterface.cc",
+  "file": "/home/sgdsg/projects/signal/ComponentInterface.cc",
+  "output": "CMakeFiles/signal.dir/ComponentInterface.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build",
+  "command": "/usr/bin/g++  -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -o CMakeFiles/signal.dir/ComponentRegistrator.cc.o -c /home/sgdsg/projects/signal/ComponentRegistrator.cc",
+  "file": "/home/sgdsg/projects/signal/ComponentRegistrator.cc",
+  "output": "CMakeFiles/signal.dir/ComponentRegistrator.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/AOPAdvice.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/AOPAdvice.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/AOPAdvice.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/AOPAdvice.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/AccessLogger.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/AccessLogger.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/AccessLogger.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/AccessLogger.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/CacheFile.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/CacheFile.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/CacheFile.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/CacheFile.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/ConfigAdapterManager.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/ConfigAdapterManager.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/ConfigAdapterManager.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/ConfigAdapterManager.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/ConfigLoader.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/ConfigLoader.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/ConfigLoader.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/ConfigLoader.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/Cookie.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/Cookie.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/Cookie.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/Cookie.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/DrClassMap.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/DrClassMap.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/DrClassMap.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/DrClassMap.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/DrTemplateBase.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/DrTemplateBase.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/DrTemplateBase.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/DrTemplateBase.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/MiddlewaresFunction.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/MiddlewaresFunction.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/MiddlewaresFunction.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/MiddlewaresFunction.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/FixedWindowRateLimiter.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/FixedWindowRateLimiter.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/FixedWindowRateLimiter.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/FixedWindowRateLimiter.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/GlobalFilters.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/GlobalFilters.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/GlobalFilters.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/GlobalFilters.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/Histogram.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/Histogram.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/Histogram.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/Histogram.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/Hodor.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/Hodor.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/Hodor.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/Hodor.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/HttpAppFrameworkImpl.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpAppFrameworkImpl.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpAppFrameworkImpl.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/HttpAppFrameworkImpl.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/HttpBinder.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpBinder.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpBinder.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/HttpBinder.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/HttpClientImpl.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpClientImpl.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpClientImpl.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/HttpClientImpl.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/HttpConnectionLimit.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpConnectionLimit.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpConnectionLimit.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/HttpConnectionLimit.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/HttpControllerBinder.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpControllerBinder.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpControllerBinder.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/HttpControllerBinder.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/HttpControllersRouter.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpControllersRouter.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpControllersRouter.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/HttpControllersRouter.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/HttpFileImpl.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpFileImpl.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpFileImpl.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/HttpFileImpl.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/HttpFileUploadRequest.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpFileUploadRequest.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpFileUploadRequest.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/HttpFileUploadRequest.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/HttpRequestImpl.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpRequestImpl.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpRequestImpl.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/HttpRequestImpl.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/HttpRequestParser.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpRequestParser.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpRequestParser.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/HttpRequestParser.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/RequestStream.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/RequestStream.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/RequestStream.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/RequestStream.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/HttpResponseImpl.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpResponseImpl.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpResponseImpl.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/HttpResponseImpl.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/HttpResponseParser.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpResponseParser.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpResponseParser.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/HttpResponseParser.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/HttpServer.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpServer.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpServer.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/HttpServer.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/HttpUtils.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpUtils.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpUtils.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/HttpUtils.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/HttpViewData.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpViewData.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/HttpViewData.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/HttpViewData.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/IntranetIpFilter.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/IntranetIpFilter.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/IntranetIpFilter.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/IntranetIpFilter.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/JsonConfigAdapter.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/JsonConfigAdapter.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/JsonConfigAdapter.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/JsonConfigAdapter.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/ListenerManager.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/ListenerManager.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/ListenerManager.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/ListenerManager.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/LocalHostFilter.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/LocalHostFilter.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/LocalHostFilter.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/LocalHostFilter.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/MultiPart.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/MultiPart.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/MultiPart.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/MultiPart.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/MultipartStreamParser.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/MultipartStreamParser.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/MultipartStreamParser.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/MultipartStreamParser.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/NotFound.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/NotFound.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/NotFound.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/NotFound.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/PluginsManager.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/PluginsManager.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/PluginsManager.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/PluginsManager.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/PromExporter.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/PromExporter.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/PromExporter.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/PromExporter.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/RangeParser.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/RangeParser.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/RangeParser.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/RangeParser.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/RateLimiter.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/RateLimiter.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/RateLimiter.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/RateLimiter.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/RealIpResolver.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/RealIpResolver.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/RealIpResolver.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/RealIpResolver.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/SecureSSLRedirector.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/SecureSSLRedirector.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/SecureSSLRedirector.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/SecureSSLRedirector.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/Redirector.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/Redirector.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/Redirector.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/Redirector.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/SessionManager.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/SessionManager.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/SessionManager.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/SessionManager.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/SlashRemover.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/SlashRemover.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/SlashRemover.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/SlashRemover.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/SlidingWindowRateLimiter.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/SlidingWindowRateLimiter.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/SlidingWindowRateLimiter.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/SlidingWindowRateLimiter.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/StaticFileRouter.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/StaticFileRouter.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/StaticFileRouter.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/StaticFileRouter.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/TaskTimeoutFlag.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/TaskTimeoutFlag.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/TaskTimeoutFlag.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/TaskTimeoutFlag.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/TokenBucketRateLimiter.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/TokenBucketRateLimiter.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/TokenBucketRateLimiter.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/TokenBucketRateLimiter.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/Utilities.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/Utilities.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/Utilities.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/Utilities.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/WebSocketClientImpl.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/WebSocketClientImpl.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/WebSocketClientImpl.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/WebSocketClientImpl.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/WebSocketConnectionImpl.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/WebSocketConnectionImpl.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/WebSocketConnectionImpl.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/WebSocketConnectionImpl.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/YamlConfigAdapter.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/YamlConfigAdapter.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/YamlConfigAdapter.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/YamlConfigAdapter.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/drogon_test.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/drogon_test.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/drogon_test.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/drogon_test.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/SharedLibManager.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/SharedLibManager.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/SharedLibManager.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/SharedLibManager.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/sqlite3_impl/Sqlite3Connection.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/sqlite3_impl/Sqlite3Connection.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/sqlite3_impl/Sqlite3Connection.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/sqlite3_impl/Sqlite3Connection.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/sqlite3_impl/Sqlite3ResultImpl.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/sqlite3_impl/Sqlite3ResultImpl.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/sqlite3_impl/Sqlite3ResultImpl.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/sqlite3_impl/Sqlite3ResultImpl.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/RedisClientSkipped.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/RedisClientSkipped.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/RedisClientSkipped.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/RedisClientSkipped.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/RedisResultSkipped.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/RedisResultSkipped.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/RedisResultSkipped.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/RedisResultSkipped.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/lib/src/RedisClientManagerSkipped.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/RedisClientManagerSkipped.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/src/RedisClientManagerSkipped.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/lib/src/RedisClientManagerSkipped.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/ArrayParser.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/ArrayParser.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/ArrayParser.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/ArrayParser.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/Criteria.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/Criteria.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/Criteria.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/Criteria.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/DbClient.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/DbClient.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/DbClient.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/DbClient.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/DbClientImpl.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/DbClientImpl.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/DbClientImpl.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/DbClientImpl.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/DbClientLockFree.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/DbClientLockFree.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/DbClientLockFree.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/DbClientLockFree.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/DbConnection.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/DbConnection.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/DbConnection.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/DbConnection.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/DbListener.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/DbListener.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/DbListener.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/DbListener.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/Exception.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/Exception.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/Exception.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/Exception.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/Field.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/Field.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/Field.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/Field.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/Result.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/Result.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/Result.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/Result.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/Row.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/Row.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/Row.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/Row.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/SqlBinder.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/SqlBinder.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/SqlBinder.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/SqlBinder.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/TransactionImpl.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/TransactionImpl.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/TransactionImpl.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/TransactionImpl.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/RestfulController.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/RestfulController.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/RestfulController.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/RestfulController.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -I/home/sgdsg/projects/signal/build/_deps/drogon-build -I/home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -isystem /usr/include/uuid -g -std=c++17 -o CMakeFiles/drogon.dir/orm_lib/src/DbClientManager.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/DbClientManager.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/src/DbClientManager.cc",
+  "output": "_deps/drogon-build/CMakeFiles/drogon.dir/orm_lib/src/DbClientManager.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/utils/AsyncFileLogger.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/AsyncFileLogger.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/AsyncFileLogger.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/utils/AsyncFileLogger.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/utils/ConcurrentTaskQueue.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/ConcurrentTaskQueue.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/ConcurrentTaskQueue.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/utils/ConcurrentTaskQueue.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/utils/Date.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/Date.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/Date.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/utils/Date.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/utils/LogStream.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/LogStream.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/LogStream.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/utils/LogStream.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/utils/Logger.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/Logger.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/Logger.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/utils/Logger.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/utils/MsgBuffer.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/MsgBuffer.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/MsgBuffer.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/utils/MsgBuffer.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/utils/SerialTaskQueue.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/SerialTaskQueue.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/SerialTaskQueue.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/utils/SerialTaskQueue.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/utils/TimingWheel.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/TimingWheel.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/TimingWheel.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/utils/TimingWheel.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/utils/Utilities.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/Utilities.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/Utilities.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/utils/Utilities.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/EventLoop.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/EventLoop.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/EventLoop.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/EventLoop.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/EventLoopThread.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/EventLoopThread.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/EventLoopThread.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/EventLoopThread.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/EventLoopThreadPool.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/EventLoopThreadPool.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/EventLoopThreadPool.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/EventLoopThreadPool.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/InetAddress.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/InetAddress.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/InetAddress.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/InetAddress.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/TcpClient.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/TcpClient.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/TcpClient.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/TcpClient.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/TcpServer.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/TcpServer.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/TcpServer.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/TcpServer.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/Channel.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/Channel.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/Channel.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/Channel.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/Acceptor.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/Acceptor.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/Acceptor.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/Acceptor.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/Connector.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/Connector.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/Connector.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/Connector.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/Poller.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/Poller.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/Poller.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/Poller.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/Socket.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/Socket.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/Socket.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/Socket.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/MemBufferNode.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/MemBufferNode.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/MemBufferNode.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/MemBufferNode.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/StreamBufferNode.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/StreamBufferNode.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/StreamBufferNode.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/StreamBufferNode.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/AsyncStreamBufferNode.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/AsyncStreamBufferNode.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/AsyncStreamBufferNode.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/AsyncStreamBufferNode.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/TcpConnectionImpl.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/TcpConnectionImpl.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/TcpConnectionImpl.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/TcpConnectionImpl.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/Timer.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/Timer.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/Timer.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/Timer.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/TimerQueue.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/TimerQueue.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/TimerQueue.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/TimerQueue.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/poller/EpollPoller.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/poller/EpollPoller.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/poller/EpollPoller.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/poller/EpollPoller.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/poller/KQueue.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/poller/KQueue.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/poller/KQueue.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/poller/KQueue.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/poller/PollPoller.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/poller/PollPoller.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/poller/PollPoller.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/poller/PollPoller.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/FileBufferNodeUnix.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/FileBufferNodeUnix.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/FileBufferNodeUnix.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/FileBufferNodeUnix.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/tlsprovider/OpenSSLProvider.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/tlsprovider/OpenSSLProvider.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/tlsprovider/OpenSSLProvider.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/tlsprovider/OpenSSLProvider.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/utils/crypto/openssl.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/crypto/openssl.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils/crypto/openssl.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/utils/crypto/openssl.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor",
+  "command": "/usr/bin/g++ -DCARES_STATICLIB -DTRANTOR_TLS_PROVIDER=OpenSSL -DUSE_OPENSSL -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -I/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/utils -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner -I/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/third_party/wepoll -g -std=c++14 -Wall -Wextra -Werror -o CMakeFiles/trantor.dir/trantor/net/inner/AresResolver.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/AresResolver.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor/trantor/net/inner/AresResolver.cc",
+  "output": "_deps/drogon-build/trantor/CMakeFiles/trantor.dir/trantor/net/inner/AresResolver.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/client.dir/client_example/main.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/client_example/main.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/client_example/main.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/client.dir/client_example/main.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/websocket_client.dir/websocket_client/WebSocketClient.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/websocket_client/WebSocketClient.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/websocket_client/WebSocketClient.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/websocket_client.dir/websocket_client/WebSocketClient.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/websocket_server.dir/websocket_server/WebSocketServer.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/websocket_server/WebSocketServer.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/websocket_server/WebSocketServer.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/websocket_server.dir/websocket_server/WebSocketServer.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/benchmark.dir/benchmark/BenchmarkCtrl.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/benchmark/BenchmarkCtrl.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/benchmark/BenchmarkCtrl.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/benchmark.dir/benchmark/BenchmarkCtrl.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/benchmark.dir/benchmark/JsonCtrl.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/benchmark/JsonCtrl.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/benchmark/JsonCtrl.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/benchmark.dir/benchmark/JsonCtrl.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/benchmark.dir/benchmark/main.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/benchmark/main.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/benchmark/main.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/benchmark.dir/benchmark/main.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/helloworld.dir/helloworld/main.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/helloworld/main.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/helloworld/main.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/helloworld.dir/helloworld/main.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/helloworld.dir/helloworld/HelloController.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/helloworld/HelloController.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/helloworld/HelloController.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/helloworld.dir/helloworld/HelloController.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/helloworld.dir/helloworld/HelloViewController.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/helloworld/HelloViewController.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/helloworld/HelloViewController.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/helloworld.dir/helloworld/HelloViewController.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/helloworld.dir/HelloView.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/examples/HelloView.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples/HelloView.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/helloworld.dir/HelloView.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/file_upload.dir/file_upload/file_upload.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/file_upload/file_upload.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/file_upload/file_upload.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/file_upload.dir/file_upload/file_upload.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/file_upload.dir/FileUpload.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/examples/FileUpload.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples/FileUpload.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/file_upload.dir/FileUpload.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/login_session.dir/login_session/main.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/login_session/main.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/login_session/main.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/login_session.dir/login_session/main.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/login_session.dir/LoginPage.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/examples/LoginPage.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples/LoginPage.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/login_session.dir/LoginPage.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/login_session.dir/LogoutPage.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/examples/LogoutPage.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples/LogoutPage.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/login_session.dir/LogoutPage.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/jsonstore.dir/jsonstore/main.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/jsonstore/main.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/jsonstore/main.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/jsonstore.dir/jsonstore/main.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/redis_simple.dir/redis/main.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/redis/main.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/redis/main.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/redis_simple.dir/redis/main.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/redis_simple.dir/redis/controllers/Client.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/redis/controllers/Client.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/redis/controllers/Client.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/redis_simple.dir/redis/controllers/Client.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/redis_simple.dir/redis/controllers/WsClient.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/redis/controllers/WsClient.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/redis/controllers/WsClient.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/redis_simple.dir/redis/controllers/WsClient.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/redis_chat.dir/redis_chat/main.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/redis_chat/main.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/redis_chat/main.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/redis_chat.dir/redis_chat/main.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/redis_chat.dir/redis_chat/controllers/Chat.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/redis_chat/controllers/Chat.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/redis_chat/controllers/Chat.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/redis_chat.dir/redis_chat/controllers/Chat.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/async_stream.dir/async_stream/main.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/async_stream/main.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/async_stream/main.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/async_stream.dir/async_stream/main.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/async_stream.dir/async_stream/RequestStreamExampleCtrl.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/async_stream/RequestStreamExampleCtrl.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/async_stream/RequestStreamExampleCtrl.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/async_stream.dir/async_stream/RequestStreamExampleCtrl.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/examples",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/cors.dir/cors/main.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/examples/cors/main.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/examples/cors/main.cc",
+  "output": "_deps/drogon-build/examples/CMakeFiles/cors.dir/cors/main.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/_drogon_ctl.dir/main.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/main.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/main.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/_drogon_ctl.dir/main.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/_drogon_ctl.dir/cmd.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/cmd.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/cmd.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/_drogon_ctl.dir/cmd.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/_drogon_ctl.dir/create.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/_drogon_ctl.dir/create.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/_drogon_ctl.dir/create_view.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create_view.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create_view.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/_drogon_ctl.dir/create_view.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/cmd.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/cmd.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/cmd.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/cmd.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/create.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/create.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/create_controller.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create_controller.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create_controller.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/create_controller.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/create_filter.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create_filter.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create_filter.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/create_filter.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/create_model.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create_model.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create_model.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/create_model.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/create_plugin.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create_plugin.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create_plugin.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/create_plugin.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/create_project.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create_project.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create_project.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/create_project.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/create_view.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create_view.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/create_view.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/create_view.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/help.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/help.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/help.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/help.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/main.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/main.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/main.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/main.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/press.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/press.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/press.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/press.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/version.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/version.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl/version.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/version.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/cmake.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/cmake.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/cmake.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/cmake.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/config_json.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/config_json.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/config_json.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/config_json.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/config_yaml.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/config_yaml.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/config_yaml.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/config_yaml.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/demoMain.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/demoMain.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/demoMain.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/demoMain.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/filter_cc.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/filter_cc.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/filter_cc.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/filter_cc.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/filter_h.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/filter_h.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/filter_h.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/filter_h.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/gitignore.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/gitignore.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/gitignore.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/gitignore.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/model_cc.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/model_cc.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/model_cc.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/model_cc.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/model_h.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/model_h.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/model_h.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/model_h.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/model_json.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/model_json.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/model_json.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/model_json.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/plugin_cc.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/plugin_cc.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/plugin_cc.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/plugin_cc.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/plugin_h.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/plugin_h.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/plugin_h.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/plugin_h.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/restful_controller_base_cc.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/restful_controller_base_cc.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/restful_controller_base_cc.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/restful_controller_base_cc.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/restful_controller_base_h.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/restful_controller_base_h.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/restful_controller_base_h.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/restful_controller_base_h.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/restful_controller_cc.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/restful_controller_cc.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/restful_controller_cc.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/restful_controller_cc.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/restful_controller_custom_cc.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/restful_controller_custom_cc.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/restful_controller_custom_cc.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/restful_controller_custom_cc.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/restful_controller_custom_h.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/restful_controller_custom_h.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/restful_controller_custom_h.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/restful_controller_custom_h.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/restful_controller_h.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/restful_controller_h.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/restful_controller_h.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/restful_controller_h.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/test_cmake.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/test_cmake.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/test_cmake.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/test_cmake.cc.o"
+},
+{
+  "directory": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl",
+  "command": "/usr/bin/g++ -DUSE_BROTLI -DUSE_OSSP_UUID=0 -I/home/sgdsg/projects/signal/build/_deps/drogon-src/drogon_ctl -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/trantor -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/exports -isystem /home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports -g -std=c++17 -o CMakeFiles/drogon_ctl.dir/test_main.cc.o -c /home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/test_main.cc",
+  "file": "/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/test_main.cc",
+  "output": "_deps/drogon-build/drogon_ctl/CMakeFiles/drogon_ctl.dir/test_main.cc.o"
+}
+]

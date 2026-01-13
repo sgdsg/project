@@ -1,0 +1,13 @@
+{
+  "body": {
+    "content": "ewogICAgImFtcGxpdHVkZSI6IDEwMDAwLAogICAgImZyZXF1ZW5jeSI6IDQ0MCwKICAgICJzYW1wbGVfcmF0ZV9oeiI6IDQ0MTAwLAogICAgImZmdF9yYXRlIjogODE5MiwKICAgICJmZnRfZW5hYmxlIjogdHJ1ZSwKICB9",
+    "file": false,
+    "fileSize": false
+  },
+  "headers": {
+    "content-type": "application/json"
+  },
+  "method": "POST",
+  "title": "New HTTP Request",
+  "url": "http://localhost:1037/signal"
+}

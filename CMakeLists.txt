@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.14)
+project(signal)
+add_executable(signal main.cpp SignalConfig.cc WebSocketManager.cc ConfigController.cc DtoJson.cc SignalManager.cc SinGenerator.cc FFTGenerator.cc ConnectionPtrWrapper.cc ComponentInterface.cc ComponentRegistrator.cc)
+include(cmake/CPM.cmake)
+CPMAddPackage("gh:drogonframework/drogon#v1.9.11")
+find_package(PkgConfig REQUIRED)
+pkg_check_modules(FFTW3 REQUIRED fftw3)
+target_link_libraries(signal PRIVATE drogon ${FFTW3_LIBRARIES})  

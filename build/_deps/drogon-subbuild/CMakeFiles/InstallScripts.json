@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/sgdsg/projects/signal/build/_deps/drogon-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

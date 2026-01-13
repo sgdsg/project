@@ -1,0 +1,7 @@
+{
+    "amplitude": 10000,
+    "frequency": 440,
+    "sample_rate_hz": 44100,
+    "fft_rate": 8192,
+    "fft_enable": true
+  }

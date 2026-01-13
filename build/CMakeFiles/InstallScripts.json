@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/sgdsg/projects/signal/build/cmake_install.cmake",
+		"/home/sgdsg/projects/signal/build/_deps/drogon-build/cmake_install.cmake",
+		"/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/cmake_install.cmake",
+		"/home/sgdsg/projects/signal/build/_deps/drogon-build/examples/cmake_install.cmake",
+		"/home/sgdsg/projects/signal/build/_deps/drogon-build/drogon_ctl/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

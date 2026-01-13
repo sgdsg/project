@@ -1,0 +1,1573 @@
+{
+	"archive" : {},
+	"artifacts" : 
+	[
+		{
+			"path" : "_deps/drogon-build/libdrogon.a"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"install",
+			"target_link_libraries",
+			"add_definitions",
+			"target_include_directories",
+			"set_target_properties",
+			"target_sources"
+		],
+		"files" : 
+		[
+			"build/_deps/drogon-src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 56,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 683,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 139,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 248,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 234,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 121,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 116,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 223,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 610,
+				"parent" : 0
+			},
+			{
+				"command" : 6,
+				"file" : 0,
+				"line" : 755,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -std=c++17"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 4,
+					"define" : "USE_BROTLI"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "USE_OSSP_UUID=0"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 6,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-src/lib/inc"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-build/lib/inc"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-src/orm_lib/inc"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-src/nosql_lib/redis/inc"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-build"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-build/exports"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-src/trantor"
+				},
+				{
+					"backtrace" : 3,
+					"isSystem" : true,
+					"path" : "/home/sgdsg/projects/signal/build/_deps/drogon-build/trantor/exports"
+				},
+				{
+					"backtrace" : 8,
+					"isSystem" : true,
+					"path" : "/usr/include/uuid"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					9
+				],
+				"standard" : "17"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "trantor::@8304ebb9aecab0fb08f9"
+		}
+	],
+	"id" : "drogon::@3e48f7b6fa41bde1e32a",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 2,
+				"path" : "lib"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "/usr/local"
+		}
+	},
+	"name" : "drogon",
+	"nameOnDisk" : "libdrogon.a",
+	"paths" : 
+	{
+		"build" : "_deps/drogon-build",
+		"source" : "build/_deps/drogon-src"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74
+			]
+		},
+		{
+			"name" : "Private Headers",
+			"sourceIndexes" : 
+			[
+				75,
+				76,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82,
+				83,
+				84,
+				85,
+				86,
+				87,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				95,
+				96,
+				97,
+				98,
+				99,
+				100,
+				101,
+				102,
+				103,
+				104,
+				105,
+				106,
+				107,
+				108,
+				109,
+				110,
+				111,
+				112,
+				113,
+				114,
+				115,
+				116,
+				117,
+				118,
+				119
+			]
+		},
+		{
+			"name" : "Public API",
+			"sourceIndexes" : 
+			[
+				120,
+				121,
+				122,
+				123,
+				124,
+				125,
+				126,
+				127,
+				128,
+				129,
+				130,
+				131,
+				132,
+				133,
+				134,
+				135,
+				136,
+				137,
+				138,
+				139,
+				140,
+				141,
+				142,
+				143,
+				144,
+				145,
+				146,
+				147,
+				148,
+				149,
+				150,
+				151,
+				152,
+				153,
+				154,
+				155,
+				156,
+				157,
+				158,
+				159,
+				160,
+				161,
+				162,
+				163,
+				164,
+				165,
+				166,
+				167,
+				168,
+				169,
+				170,
+				171,
+				172,
+				173,
+				174,
+				175,
+				176,
+				177,
+				178,
+				179,
+				180,
+				181,
+				182,
+				183,
+				184,
+				185,
+				186,
+				187,
+				188,
+				189,
+				190,
+				191,
+				192,
+				193,
+				194,
+				195,
+				196,
+				197,
+				198,
+				199
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/AOPAdvice.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/AccessLogger.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/CacheFile.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/ConfigAdapterManager.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/ConfigLoader.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/Cookie.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/DrClassMap.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/DrTemplateBase.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/MiddlewaresFunction.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/FixedWindowRateLimiter.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/GlobalFilters.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/Histogram.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/Hodor.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/HttpAppFrameworkImpl.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/HttpBinder.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/HttpClientImpl.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/HttpConnectionLimit.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/HttpControllerBinder.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/HttpControllersRouter.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/HttpFileImpl.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/HttpFileUploadRequest.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/HttpRequestImpl.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/HttpRequestParser.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/RequestStream.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/HttpResponseImpl.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/HttpResponseParser.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/HttpServer.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/HttpUtils.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/HttpViewData.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/IntranetIpFilter.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/JsonConfigAdapter.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/ListenerManager.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/LocalHostFilter.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/MultiPart.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/MultipartStreamParser.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/NotFound.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/PluginsManager.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/PromExporter.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/RangeParser.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/RateLimiter.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/RealIpResolver.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/SecureSSLRedirector.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/Redirector.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/SessionManager.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/SlashRemover.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/SlidingWindowRateLimiter.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/StaticFileRouter.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/TaskTimeoutFlag.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/TokenBucketRateLimiter.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/Utilities.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/WebSocketClientImpl.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/WebSocketConnectionImpl.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/YamlConfigAdapter.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/drogon_test.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/SharedLibManager.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/sqlite3_impl/Sqlite3Connection.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/sqlite3_impl/Sqlite3ResultImpl.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/RedisClientSkipped.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/RedisResultSkipped.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/lib/src/RedisClientManagerSkipped.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/ArrayParser.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/Criteria.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/DbClient.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/DbClientImpl.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/DbClientLockFree.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/DbConnection.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/DbListener.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/Exception.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/Field.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/Result.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/Row.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/SqlBinder.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/TransactionImpl.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/RestfulController.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"compileGroupIndex" : 0,
+			"path" : "build/_deps/drogon-src/orm_lib/src/DbClientManager.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/AOPAdvice.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/CacheFile.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/ConfigLoader.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/ControllerBinderBase.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/MiddlewaresFunction.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/HttpAppFrameworkImpl.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/HttpClientImpl.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/HttpConnectionLimit.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/HttpControllerBinder.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/HttpControllersRouter.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/HttpFileImpl.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/HttpFileUploadRequest.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/HttpMessageBody.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/HttpRequestImpl.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/HttpRequestParser.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/HttpResponseImpl.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/HttpResponseParser.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/HttpServer.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/HttpUtils.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/impl_forwards.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/ListenerManager.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/PluginsManager.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/SessionManager.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/SpinLock.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/StaticFileRouter.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/TaskTimeoutFlag.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/WebSocketClientImpl.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/WebSocketConnectionImpl.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/FixedWindowRateLimiter.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/SlidingWindowRateLimiter.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/TokenBucketRateLimiter.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/ConfigAdapterManager.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/JsonConfigAdapter.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/YamlConfigAdapter.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/ConfigAdapter.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/MultipartStreamParser.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/SharedLibManager.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/src/sqlite3_impl/Sqlite3Connection.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/src/sqlite3_impl/Sqlite3ResultImpl.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/RedisClientManager.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/src/DbClientManager.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/src/DbClientImpl.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/src/DbConnection.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/src/ResultImpl.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/src/TransactionImpl.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/Attribute.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/CacheMap.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/Cookie.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/DrClassMap.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/DrObject.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/DrTemplate.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/DrTemplateBase.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/HttpAppFramework.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/HttpBinder.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/HttpClient.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/HttpController.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/HttpFilter.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/HttpMiddleware.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/HttpRequest.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/RequestStream.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/HttpResponse.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/HttpSimpleController.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/HttpTypes.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/HttpViewData.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/IntranetIpFilter.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/IOThreadStorage.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/LocalHostFilter.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/MultiPart.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/NotFound.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/Session.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/UploadFile.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/WebSocketClient.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/WebSocketConnection.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/WebSocketController.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/drogon.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-build/lib/inc/drogon/version.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/drogon_callbacks.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/PubSubService.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/drogon_test.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/RateLimiter.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-build/exports/drogon/exports.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/ArrayParser.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/BaseBuilder.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/Criteria.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/DbClient.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/DbConfig.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/DbListener.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/DbTypes.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/Exception.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/Field.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/FunctionTraits.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/Mapper.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/CoroMapper.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/Result.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/ResultIterator.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/Row.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/RowIterator.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/SqlBinder.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/orm_lib/inc/drogon/orm/RestfulController.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/utils/coroutine.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/utils/FunctionTraits.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/utils/HttpConstraint.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/utils/OStringStream.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/utils/Utilities.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/utils/monitoring.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/plugins/Plugin.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/plugins/Redirector.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/plugins/SecureSSLRedirector.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/plugins/AccessLogger.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/plugins/RealIpResolver.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/plugins/Hodor.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/plugins/SlashRemover.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/plugins/GlobalFilters.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/plugins/PromExporter.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/nosql_lib/redis/inc/drogon/nosql/RedisClient.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/nosql_lib/redis/inc/drogon/nosql/RedisResult.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/nosql_lib/redis/inc/drogon/nosql/RedisSubscriber.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/nosql_lib/redis/inc/drogon/nosql/RedisException.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/utils/monitoring/Counter.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/utils/monitoring/Metric.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/utils/monitoring/Registry.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/utils/monitoring/Collector.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/utils/monitoring/Sample.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/utils/monitoring/Gauge.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 10,
+			"path" : "build/_deps/drogon-src/lib/inc/drogon/utils/monitoring/Histogram.h",
+			"sourceGroupIndex" : 2
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}

@@ -1,0 +1,267 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"build/_deps/drogon-src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 683,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 689,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 710,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 717,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 726,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 738,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 752,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 795,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 813,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "lib",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"_deps/drogon-build/libdrogon.a"
+			],
+			"targetId" : "drogon::@3e48f7b6fa41bde1e32a",
+			"targetIndex" : 5,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "include/drogon",
+			"paths" : 
+			[
+				"build/_deps/drogon-src/lib/inc/drogon/Attribute.h",
+				"build/_deps/drogon-src/lib/inc/drogon/CacheMap.h",
+				"build/_deps/drogon-src/lib/inc/drogon/Cookie.h",
+				"build/_deps/drogon-src/lib/inc/drogon/DrClassMap.h",
+				"build/_deps/drogon-src/lib/inc/drogon/DrObject.h",
+				"build/_deps/drogon-src/lib/inc/drogon/DrTemplate.h",
+				"build/_deps/drogon-src/lib/inc/drogon/DrTemplateBase.h",
+				"build/_deps/drogon-src/lib/inc/drogon/HttpAppFramework.h",
+				"build/_deps/drogon-src/lib/inc/drogon/HttpBinder.h",
+				"build/_deps/drogon-src/lib/inc/drogon/HttpClient.h",
+				"build/_deps/drogon-src/lib/inc/drogon/HttpController.h",
+				"build/_deps/drogon-src/lib/inc/drogon/HttpFilter.h",
+				"build/_deps/drogon-src/lib/inc/drogon/HttpMiddleware.h",
+				"build/_deps/drogon-src/lib/inc/drogon/HttpRequest.h",
+				"build/_deps/drogon-src/lib/inc/drogon/RequestStream.h",
+				"build/_deps/drogon-src/lib/inc/drogon/HttpResponse.h",
+				"build/_deps/drogon-src/lib/inc/drogon/HttpSimpleController.h",
+				"build/_deps/drogon-src/lib/inc/drogon/HttpTypes.h",
+				"build/_deps/drogon-src/lib/inc/drogon/HttpViewData.h",
+				"build/_deps/drogon-src/lib/inc/drogon/IntranetIpFilter.h",
+				"build/_deps/drogon-src/lib/inc/drogon/IOThreadStorage.h",
+				"build/_deps/drogon-src/lib/inc/drogon/LocalHostFilter.h",
+				"build/_deps/drogon-src/lib/inc/drogon/MultiPart.h",
+				"build/_deps/drogon-src/lib/inc/drogon/NotFound.h",
+				"build/_deps/drogon-src/lib/inc/drogon/Session.h",
+				"build/_deps/drogon-src/lib/inc/drogon/UploadFile.h",
+				"build/_deps/drogon-src/lib/inc/drogon/WebSocketClient.h",
+				"build/_deps/drogon-src/lib/inc/drogon/WebSocketConnection.h",
+				"build/_deps/drogon-src/lib/inc/drogon/WebSocketController.h",
+				"build/_deps/drogon-src/lib/inc/drogon/drogon.h",
+				"build/_deps/drogon-build/lib/inc/drogon/version.h",
+				"build/_deps/drogon-src/lib/inc/drogon/drogon_callbacks.h",
+				"build/_deps/drogon-src/lib/inc/drogon/PubSubService.h",
+				"build/_deps/drogon-src/lib/inc/drogon/drogon_test.h",
+				"build/_deps/drogon-src/lib/inc/drogon/RateLimiter.h",
+				"build/_deps/drogon-build/exports/drogon/exports.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 3,
+			"component" : "Unspecified",
+			"destination" : "include/drogon/orm",
+			"paths" : 
+			[
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/ArrayParser.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/BaseBuilder.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/Criteria.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/DbClient.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/DbConfig.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/DbListener.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/DbTypes.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/Exception.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/Field.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/FunctionTraits.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/Mapper.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/CoroMapper.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/Result.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/ResultIterator.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/Row.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/RowIterator.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/SqlBinder.h",
+				"build/_deps/drogon-src/orm_lib/inc/drogon/orm/RestfulController.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 4,
+			"component" : "Unspecified",
+			"destination" : "include/drogon/nosql",
+			"paths" : 
+			[
+				"build/_deps/drogon-src/nosql_lib/redis/inc/drogon/nosql/RedisClient.h",
+				"build/_deps/drogon-src/nosql_lib/redis/inc/drogon/nosql/RedisResult.h",
+				"build/_deps/drogon-src/nosql_lib/redis/inc/drogon/nosql/RedisSubscriber.h",
+				"build/_deps/drogon-src/nosql_lib/redis/inc/drogon/nosql/RedisException.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 5,
+			"component" : "Unspecified",
+			"destination" : "include/drogon/utils",
+			"paths" : 
+			[
+				"build/_deps/drogon-src/lib/inc/drogon/utils/coroutine.h",
+				"build/_deps/drogon-src/lib/inc/drogon/utils/FunctionTraits.h",
+				"build/_deps/drogon-src/lib/inc/drogon/utils/HttpConstraint.h",
+				"build/_deps/drogon-src/lib/inc/drogon/utils/OStringStream.h",
+				"build/_deps/drogon-src/lib/inc/drogon/utils/Utilities.h",
+				"build/_deps/drogon-src/lib/inc/drogon/utils/monitoring.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 6,
+			"component" : "Unspecified",
+			"destination" : "include/drogon/utils/monitoring",
+			"paths" : 
+			[
+				"build/_deps/drogon-src/lib/inc/drogon/utils/monitoring/Counter.h",
+				"build/_deps/drogon-src/lib/inc/drogon/utils/monitoring/Metric.h",
+				"build/_deps/drogon-src/lib/inc/drogon/utils/monitoring/Registry.h",
+				"build/_deps/drogon-src/lib/inc/drogon/utils/monitoring/Collector.h",
+				"build/_deps/drogon-src/lib/inc/drogon/utils/monitoring/Sample.h",
+				"build/_deps/drogon-src/lib/inc/drogon/utils/monitoring/Gauge.h",
+				"build/_deps/drogon-src/lib/inc/drogon/utils/monitoring/Histogram.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 7,
+			"component" : "Unspecified",
+			"destination" : "include/drogon/plugins",
+			"paths" : 
+			[
+				"build/_deps/drogon-src/lib/inc/drogon/plugins/Plugin.h",
+				"build/_deps/drogon-src/lib/inc/drogon/plugins/Redirector.h",
+				"build/_deps/drogon-src/lib/inc/drogon/plugins/SecureSSLRedirector.h",
+				"build/_deps/drogon-src/lib/inc/drogon/plugins/AccessLogger.h",
+				"build/_deps/drogon-src/lib/inc/drogon/plugins/RealIpResolver.h",
+				"build/_deps/drogon-src/lib/inc/drogon/plugins/Hodor.h",
+				"build/_deps/drogon-src/lib/inc/drogon/plugins/SlashRemover.h",
+				"build/_deps/drogon-src/lib/inc/drogon/plugins/GlobalFilters.h",
+				"build/_deps/drogon-src/lib/inc/drogon/plugins/PromExporter.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 8,
+			"component" : "dev",
+			"destination" : "lib/cmake/Drogon",
+			"paths" : 
+			[
+				"build/_deps/drogon-build/CMakeFiles/DrogonConfig.cmake",
+				"build/_deps/drogon-build/DrogonConfigVersion.cmake",
+				"build/_deps/drogon-src/cmake_modules/FindUUID.cmake",
+				"build/_deps/drogon-src/cmake_modules/FindJsoncpp.cmake",
+				"build/_deps/drogon-src/cmake_modules/FindSQLite3.cmake",
+				"build/_deps/drogon-src/cmake_modules/FindMySQL.cmake",
+				"build/_deps/drogon-src/cmake_modules/Findpg.cmake",
+				"build/_deps/drogon-src/cmake_modules/FindBrotli.cmake",
+				"build/_deps/drogon-src/cmake_modules/Findcoz-profiler.cmake",
+				"build/_deps/drogon-src/cmake_modules/FindHiredis.cmake",
+				"build/_deps/drogon-src/cmake_modules/FindFilesystem.cmake",
+				"build/_deps/drogon-src/cmake/DrogonUtilities.cmake",
+				"build/_deps/drogon-src/cmake/ParseAndAddDrogonTests.cmake"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 9,
+			"component" : "dev",
+			"destination" : "lib/cmake/Drogon",
+			"exportName" : "DrogonTargets",
+			"exportTargets" : 
+			[
+				{
+					"id" : "drogon::@3e48f7b6fa41bde1e32a",
+					"index" : 5
+				}
+			],
+			"paths" : 
+			[
+				"_deps/drogon-build/CMakeFiles/Export/9fe51f2b716a6bd37518a903e3e9a4cf/DrogonTargets.cmake"
+			],
+			"type" : "export"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "_deps/drogon-build",
+		"source" : "build/_deps/drogon-src"
+	}
+}

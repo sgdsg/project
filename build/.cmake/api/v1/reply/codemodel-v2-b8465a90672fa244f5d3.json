@@ -1,0 +1,306 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						13
+					]
+				},
+				{
+					"build" : "_deps/drogon-build",
+					"childIndexes" : 
+					[
+						2,
+						3,
+						4
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.drogon-build-Debug-c4d9be2732420a72a976.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "build/_deps/drogon-src",
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"build" : "_deps/drogon-build/trantor",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.drogon-build.trantor-Debug-5209cc6a2f76f2c0b6bd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 2,
+					"source" : "build/_deps/drogon-src/trantor",
+					"targetIndexes" : 
+					[
+						14
+					]
+				},
+				{
+					"build" : "_deps/drogon-build/examples",
+					"jsonFile" : "directory-_deps.drogon-build.examples-Debug-2ece63ccb7e41fbd4a61.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "build/_deps/drogon-src/examples",
+					"targetIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						15,
+						16
+					]
+				},
+				{
+					"build" : "_deps/drogon-build/drogon_ctl",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.drogon-build.drogon_ctl-Debug-0329d8db767b521ae3fb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "build/_deps/drogon-src/drogon_ctl",
+					"targetIndexes" : 
+					[
+						0,
+						6
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "signal",
+					"targetIndexes" : 
+					[
+						13
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						2
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						3,
+						4
+					],
+					"name" : "drogon",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						15,
+						16
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "trantor",
+					"parentIndex" : 1,
+					"targetIndexes" : 
+					[
+						14
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 4,
+					"id" : "_drogon_ctl::@2058937a0b9a64ffea5e",
+					"jsonFile" : "target-_drogon_ctl-Debug-a055e0b23fa81f5987b2.json",
+					"name" : "_drogon_ctl",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "async_stream::@afc520e9c403fb276f61",
+					"jsonFile" : "target-async_stream-Debug-0f0043ff97c1094629da.json",
+					"name" : "async_stream",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "benchmark::@afc520e9c403fb276f61",
+					"jsonFile" : "target-benchmark-Debug-2dce71dc53e657fc84c9.json",
+					"name" : "benchmark",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "client::@afc520e9c403fb276f61",
+					"jsonFile" : "target-client-Debug-5b72990a6e681a73e0ad.json",
+					"name" : "client",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "cors::@afc520e9c403fb276f61",
+					"jsonFile" : "target-cors-Debug-985ed795ed8797b9074b.json",
+					"name" : "cors",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "drogon::@3e48f7b6fa41bde1e32a",
+					"jsonFile" : "target-drogon-Debug-f50638b6d8da62993553.json",
+					"name" : "drogon",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "drogon_ctl::@2058937a0b9a64ffea5e",
+					"jsonFile" : "target-drogon_ctl-Debug-c2fe17857d12b6780cf4.json",
+					"name" : "drogon_ctl",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "file_upload::@afc520e9c403fb276f61",
+					"jsonFile" : "target-file_upload-Debug-4784334a5a755823d221.json",
+					"name" : "file_upload",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "helloworld::@afc520e9c403fb276f61",
+					"jsonFile" : "target-helloworld-Debug-2750eab413599b904981.json",
+					"name" : "helloworld",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "jsonstore::@afc520e9c403fb276f61",
+					"jsonFile" : "target-jsonstore-Debug-0591234493359bb1ee7f.json",
+					"name" : "jsonstore",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "login_session::@afc520e9c403fb276f61",
+					"jsonFile" : "target-login_session-Debug-ea0c3e61274eb41cdc99.json",
+					"name" : "login_session",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "redis_chat::@afc520e9c403fb276f61",
+					"jsonFile" : "target-redis_chat-Debug-f724bf3220c66a9011b6.json",
+					"name" : "redis_chat",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "redis_simple::@afc520e9c403fb276f61",
+					"jsonFile" : "target-redis_simple-Debug-c2f616d371499be0436d.json",
+					"name" : "redis_simple",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "signal::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-signal-Debug-701bec56d9ff2efe8873.json",
+					"name" : "signal",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "trantor::@8304ebb9aecab0fb08f9",
+					"jsonFile" : "target-trantor-Debug-32f449d72c1f548285c7.json",
+					"name" : "trantor",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "websocket_client::@afc520e9c403fb276f61",
+					"jsonFile" : "target-websocket_client-Debug-0910497b72d0424891d4.json",
+					"name" : "websocket_client",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "websocket_server::@afc520e9c403fb276f61",
+					"jsonFile" : "target-websocket_server-Debug-00c624c22e8d3f3b1c15.json",
+					"name" : "websocket_server",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/sgdsg/projects/signal/build",
+		"source" : "/home/sgdsg/projects/signal"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}
